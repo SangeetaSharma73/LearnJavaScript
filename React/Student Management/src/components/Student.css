@@ -1,0 +1,82 @@
+/* Page layout */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  padding: 30px;
+}
+
+/* Inputs and select */
+input,
+select {
+  padding: 10px 12px;
+  margin: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+input:focus,
+select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.4);
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4a90e2;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* Hover effect */
+button:hover {
+  background-color: #357abd;
+  transform: translateY(-1px);
+}
+
+/* Delete button style */
+.student-card button:last-child {
+  background-color: #e74c3c;
+}
+
+.student-card button:last-child:hover {
+  background-color: #c0392b;
+}
+
+/* Student container grid */
+.student-container {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+/* Student card */
+.student-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+/* Card hover */
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Student text */
+.student-card p {
+  margin: 6px 0;
+  font-size: 15px;
+}

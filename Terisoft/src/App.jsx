@@ -21,7 +21,7 @@ export default function App() {
         setLoading(false);
       });
   }, []);
-  // console.log(data);
+  // console.log(data);j
   if (loading) return <div className="status">Loading...</div>;
   if (error) return <div className="status error">{error}</div>;
 

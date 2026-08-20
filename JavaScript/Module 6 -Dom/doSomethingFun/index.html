@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>check function</title>
+  </head>
+  <body></body>
+  <script>
+    var obj1 = {
+      address: "Mumbai,India",
+      getAddress: function () {
+        console.log(this.address);
+      },
+    };
+
+    var getAddress = obj1.getAddress;
+    var obj2 = { name: "akshay" };
+    obj2.getAddress();
+  </script>
+</html>
